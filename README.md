@@ -17,3 +17,8 @@
 ## 完整案例
 
 [陆军还是海军测试器](https://github.com/lzt4568-wq/goose-h5-rebalanced) 是用这套流程制作的完整 H5，可以参考题目、判定规则和页面结构。
+
+## 关注阿祖玩AI
+
+- [抖音个人主页](https://v.douyin.com/SJiU-yojgWg/)
+- [小红书个人主页](https://xhslink.cn/o/7e5ChaFULbE)
