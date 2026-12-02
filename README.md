@@ -1,4 +1,4 @@
-# quiz-h5-builder
+# 测试h5制作skill
 
 阿祖玩AI整理的 Codex Skill，用来把一个有传播度的梗做成手机上能玩的测试 H5。
 
